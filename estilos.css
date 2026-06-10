@@ -1,0 +1,26 @@
+body {
+    background-color: lightpink;
+    color: black;
+    font-family: sans-serif;
+}
+
+h1 {
+    color: purple;
+}
+
+h2 {
+    color: darkred;
+}
+
+h3 {
+    color: violet;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
